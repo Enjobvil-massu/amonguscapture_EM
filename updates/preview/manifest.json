@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "channel": "preview",
+  "automaticUpdate": false,
+  "repository": "Enjobvil-massu/amonguscapture_EM",
+  "offsets": {
+    "revision": "2a6298758aeee28a3fd9205b0f2e3ba67a0b291f",
+    "path": "Offsets.json",
+    "gitBlob": "0942e2026172f8d12700e360e5eadc3be87bb991",
+    "url": "https://raw.githubusercontent.com/Enjobvil-massu/amonguscapture_EM/2a6298758aeee28a3fd9205b0f2e3ba67a0b291f/Offsets.json"
+  },
+  "application": null
+}
